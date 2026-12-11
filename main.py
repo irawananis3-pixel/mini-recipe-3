@@ -2,9 +2,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Crisp 4 skin-on chicken thighs skin-down 12 minutes, glaze with "
-    "2 tbsp white miso + 1 tbsp honey, broil 2 minutes till lacquered"
-    "\u2014sweet-salty Tokyo-grill gloss."
+    "Cold dry pan: 4 skin-on chicken thighs skin-down, render untouched "
+    "12 min till skin shatters; glaze 2 tbsp white miso + 1 tbsp honey, "
+    "broil 2 min till amber."
 )
 
 
